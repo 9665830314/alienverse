@@ -1,0 +1,17 @@
+# ALIEN Tool - Requirements
+# Kali Linux Exclusive Security Toolkit
+
+# Core dependencies (should be pre-installed on Kali)
+colorama>=0.4.4
+netifaces>=0.11.0
+
+# Optional but recommended
+requests>=2.25.1
+
+# Note: Most functionality uses system tools installed via apt:
+# sudo apt install:
+#   - nmap tcpdump wireshark aircrack-ng
+#   - netdiscover nikto hydra sqlmap
+#   - metasploit-framework john hashcat
+#   - gobuster dirb whatweb sslscan
+#   - netcat curl wget
